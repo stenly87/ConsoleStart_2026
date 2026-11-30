@@ -2,7 +2,7 @@
 using System.Text.Json;
 
 namespace ConsoleApp2;
-// Дженерики
+// Обобщения
 public class Program
 {
     public static void Main()
@@ -34,7 +34,7 @@ public class Program
             Console.WriteLine("Исключение:" + e.Message);
         }
         
-        // стандартные делегаты в платформе, которые тоже используют generic-типы
+        // стандартные делегаты в платформе, которые тоже используют generic-типы (Обобщения)
         // Action это процедура, указываются типы данных для аргументов 
         Action<int> action = i => Console.WriteLine(i);
         Action<int, int> action2 = (x,y) => Console.WriteLine(x + y);
